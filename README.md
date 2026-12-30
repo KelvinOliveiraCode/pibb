@@ -12,7 +12,7 @@ Em vez de espalhar anotações, capturas, relatórios e ideias por várias ferra
 - **Acompanhar descobertas** — achados, evidências, interações externas e o andamento de cada um, do primeiro registro até o envio.
 - **Ver mapas e fluxos** — a superfície de ataque e o caminho de cada descoberta ficam visíveis, não escondidos em uma planilha.
 - **Medir o trabalho** — quantidade de achados, evidências, interações, chamadas de ferramentas, tempo de resposta, tokens gastos e taxa de acerto.
-- **Escrever relatórios** — transforme uma descoberta aprovada em um relatório pronto para enviar, em Markdown.
+- **Escrever relatórios** — transforme uma descoberta aprovada em um relatório pronto para enviar.
 - **Personalizar o painel** — temas escuros, densidade da interface, dicas explicativas e os atalhos que você preferir.
 
 ## Como a operação flui
